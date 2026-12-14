@@ -1,0 +1,6 @@
+{
+  "name": "CAT Kecukupan Data — CBT & Pengawasan Real-Time",
+  "description": "Aplikasi Computer-Based Test (CBT) TIU Kecukupan Data 50 soal pilihan ganda dengan timer, penilaian otomatis, deteksi keluar tab, kunci layar, dan dashboard pemantauan guru real-time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
